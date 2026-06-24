@@ -1,0 +1,86 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.shell-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "drawer content"
+    "footer footer";
+}
+
+.shell-header {
+  grid-area: header;
+  padding: 14px 20px;
+  background: #0f172a;
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+.shell-drawer {
+  grid-area: drawer;
+  border-right: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding: 18px;
+}
+
+.shell-drawer nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.shell-drawer a {
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 600;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.shell-drawer a.active {
+  background: #e2e8f0;
+}
+
+.shell-content {
+  grid-area: content;
+  padding: 24px;
+}
+
+.shell-footer {
+  grid-area: footer;
+  padding: 12px 20px;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffff;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .shell-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "drawer"
+      "content"
+      "footer";
+  }
+}
