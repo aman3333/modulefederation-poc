@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite build --watch & vite preview --strictPort --port 3002",
+    "dev": "vite --strictPort --port 3002",
     "build": "vite build",
     "preview": "vite preview --strictPort --port 3002"
   },

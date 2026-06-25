@@ -25,7 +25,7 @@ function SurfaceInsights() {
   return (
     <InfoCard title="Surface Insights">
       <p>Derived information on a sub-route in the surface app.</p>
-      <p>Double checking hot refresh count view: {count * 2}</p>
+      <p>Double checking hot ++ new cuiskojsldl refresh count view: {count * 2}</p>
     </InfoCard>
   );
 }
